@@ -21,7 +21,10 @@ public class TwoSum {
     public static void main(String[] args) {
        int[] nums =new int[]{3,2,4};
        int target = 6;
-        TwoSum.twoSum(nums,target);
+
+       int[] result= TwoSum.twoSum(nums,target);
+       for(int i: result)
+           System.out.println(i);
     }
 
 
